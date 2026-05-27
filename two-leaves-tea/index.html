@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Two Leaves and a Bud - Premium USDA Organic Whole Leaf Teas in compostable, plant-based pyramid sachets. Experience the perfect pluck of two leaves and a bud.">
+    <title>Two Leaves and a Bud | Organic Whole Leaf Tea & Sachets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <input type="checkbox" id="cart-drawer-toggle" class="css-toggle-input">
+    <input type="checkbox" id="search-overlay-toggle" class="css-toggle-input">
+    <input type="checkbox" id="mobile-nav-toggle" class="css-toggle-input">
+    <input type="checkbox" id="quickview-jasmine" class="css-toggle-input">
+    <input type="checkbox" id="quickview-peppermint" class="css-toggle-input">
+    <input type="checkbox" id="quickview-chai" class="css-toggle-input">
+    <span id="top-anchor"></span>
+    <div class="announcement-bar">
+        <div class="announcement-ticker">
+            <span class="ticker-item">🎉 Free US Shipping on orders over $49!</span>
+            <span class="ticker-item">🌱 100% Certified USDA Organic Whole Leaf Tea</span>
+            <span class="ticker-item">🌎 Packaged in eco-friendly compostable pyramid sachets</span>
+        </div>
+    </div>
+    <header class="main-header">
+        <div class="header-container">
+            <label for="mobile-nav-toggle" class="mobile-menu-btn" aria-label="Toggle Navigation">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </label>
+            <div class="logo-wrapper">
+                <a href="#top-anchor" class="brand-logo">
+                    <span class="logo-accent">Two Leaves</span>
+                    <span class="logo-sub">&amp; a Bud</span>
+                </a>
+            </div>
+            <nav class="desktop-nav">
+                <ul class="nav-links">
+                    <li class="has-dropdown">
+                        <a href="#shop-section" class="nav-item">Shop Teas <span class="down-arrow">▼</span></a>
+                        <div class="dropdown-panel">
+                            <div class="dropdown-grid">
+                                <div class="dropdown-col">
+                                    <h4>By Category</h4>
+                                    <ul>
+                                        <li><a href="#shop-section">Pyramid Sachets</a></li>
+                                        <li><a href="#shop-section">Loose Leaf Tea</a></li>
+                                        <li><a href="#shop-section">Naked Sachets (Bulk)</a></li>
+                                        <li><a href="#shop-section">Matcha &amp; Lattes</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-col">
+                                    <h4>By Type</h4>
+                                    <ul>
+                                        <li><a href="#shop-section">Organic Green Tea</a></li>
+                                        <li><a href="#shop-section">Organic Black Tea</a></li>
+                                        <li><a href="#shop-section">Herbal &amp; Rooibos</a></li>
+                                        <li><a href="#shop-section">Chai Tea Blend</a></li>
+                                    </ul>
+                                </div>
+                                <div class="dropdown-col dropdown-promo">
+                                    <div class="promo-card">
+                                        <div class="promo-badge">Best Seller</div>
+                                        <h5>Alpine Berry</h5>
+                                        <p>Tart, sweet, completely herbal. Try our custom cold brew favorite.</p>
+                                        <a href="#shop-section" class="promo-btn">Shop Now</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="#story-section" class="nav-item">Our Story</a></li>
+                    <li><a href="#philosophy-section" class="nav-item">Tea 101</a></li>
+                    <li><a href="#reviews-section" class="nav-item">Reviews</a></li>
+                    <li><a href="#journal-section" class="nav-item">Tea Journal</a></li>
+                </ul>
+            </nav>
+            <div class="header-utilities">
+                <label for="search-overlay-toggle" class="utility-icon" aria-label="Open Search">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </label>
+                <a href="#footer-newsletter" class="utility-icon desktop-utility" aria-label="My Account">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </a>
+                <label for="cart-drawer-toggle" class="utility-icon cart-icon-wrapper" aria-label="Open Cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    <span class="cart-count">2</span>
+                </label>
+            </div>
+        </div>
+    </header>
+    <div class="mobile-nav-panel">
+        <div class="mobile-nav-header">
+            <span class="mobile-nav-title">Menu</span>
+            <label for="mobile-nav-toggle" class="mobile-nav-close">✕</label>
+        </div>
+        <ul class="mobile-links-list">
+            <li><a href="#shop-section">Shop All Teas</a></li>
+            <li><a href="#shop-section">&mdash; Organic Green</a></li>
+            <li><a href="#shop-section">&mdash; Organic Black</a></li>
+            <li><a href="#shop-section">&mdash; Herbal Infusions</a></li>
+            <li><a href="#story-section">Our Story</a></li>
+            <li><a href="#philosophy-section">Tea 101 &amp; Brewing</a></li>
+            <li><a href="#reviews-section">Customer Testimonials</a></li>
+            <li><a href="#journal-section">The Tea Journal</a></li>
+            <li class="mobile-divider"></li>
+            <li><a href="#footer-newsletter">Join Newsletter</a></li>
+        </ul>
+        <div class="mobile-nav-footer">
+            <p>⛰️ Aspen, Colorado</p>
+            <div class="social-icons">
+                <span>FB</span> <span>IG</span> <span>TW</span> <span>PIN</span>
+            </div>
+        </div>
+    </div>
+    <label for="mobile-nav-toggle" class="mobile-nav-backdrop"></label>
+    <div class="search-overlay">
+        <label for="search-overlay-toggle" class="search-overlay-close">✕</label>
+        <div class="search-overlay-container">
+            <h3>Find Your Perfect Brew</h3>
+            <div class="search-input-wrapper">
+                <input type="text" placeholder="Search Organic Peppermint, Alpine Berry, Matcha..." class="search-input" autofocus>
+                <button class="search-submit-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="search-suggestions">
+                <h4>Popular Searches</h4>
+                <div class="suggestion-tags">
+                    <a href="#shop-section">Peppermint</a>
+                    <a href="#shop-section">Chai Latte</a>
+                    <a href="#shop-section">Compostable Sachets</a>
+                    <a href="#shop-section">Jasmine Green</a>
+                    <a href="#shop-section">Matcha Powders</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3>Your Steeped Cart (<span class="drawer-count">2</span>)</h3>
+            <label for="cart-drawer-toggle" class="cart-drawer-close">✕</label>
+        </div>
+        <div class="cart-items-container">
+            <div class="cart-item">
+                <div class="cart-item-img">
+                    <img src="./assets/green-tea.png" alt="Organic Jasmine Petal">
+                </div>
+                <div class="cart-item-details">
+                    <div class="item-title-row">
+                        <h5>Organic Jasmine Petal</h5>
+                        <span class="item-price">$12.95</span>
+                    </div>
+                    <p class="item-meta">Category: 15 Pyramid Sachets</p>
+                    <div class="item-qty-row">
+                        <div class="qty-selector">
+                            <button class="qty-btn">&minus;</button>
+                            <span class="qty-val">1</span>
+                            <button class="qty-btn">&plus;</button>
+                        </div>
+                        <a href="#shop-section" class="cart-item-remove">Remove</a>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-item">
+                <div class="cart-item-img">
+                    <img src="./assets/chai-latte.png" alt="Mountain High Chai">
+                </div>
+                <div class="cart-item-details">
+                    <div class="item-title-row">
+                        <h5>Mountain High Chai</h5>
+                        <span class="item-price">$14.50</span>
+                    </div>
+                    <p class="item-meta">Category: Latte Mix Canister</p>
+                    <div class="item-qty-row">
+                        <div class="qty-selector">
+                            <button class="qty-btn">&minus;</button>
+                            <span class="qty-val">1</span>
+                            <button class="qty-btn">&plus;</button>
+                        </div>
+                        <a href="#shop-section" class="cart-item-remove">Remove</a>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-upsell-box">
+                <div class="upsell-text">
+                    <span class="upsell-badge">Add-on</span>
+                    <h6>Eco-friendly Mug Infuser</h6>
+                    <p>Sized perfectly for mugs, pure stainless steel mesh.</p>
+                </div>
+                <button class="upsell-add-btn">+$8.00</button>
+            </div>
+        </div>
+        <div class="cart-drawer-footer">
+            <div class="cart-pricing-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span>$27.45</span>
+                </div>
+                <div class="summary-row shipping-row">
+                    <span>Shipping:</span>
+                    <span class="shipping-free">FREE</span>
+                </div>
+                <div class="shipping-progress-container">
+                    <p>🎉 You qualified for <strong>Free US Shipping</strong>!</p>
+                    <div class="progress-bar-bg"><div class="progress-bar-fill"></div></div>
+                </div>
+            </div>
+            <a href="#checkout-simulate" class="checkout-btn">Proceed to Checkout</a>
+            <p class="checkout-disclaimer">Secure checkout processed by Shopify Payments</p>
+        </div>
+    </div>
+    <label for="cart-drawer-toggle" class="cart-drawer-backdrop"></label>
+    <section class="hero-section" id="hero-section">
+        <div class="hero-bg-wrapper">
+            <img src="./assets/hero-bg.png" alt="Mountain Tea Garden background" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🌄 Mountain Steeped, Nature Perfected</div>
+            <h1>The Whole Leaf.<br><span class="highlight-text">Nothing Less.</span></h1>
+            <p class="hero-subtext">We source the top two leaves and one bud for the perfect organic brew, packed in eco-friendly plant-based sachets that fully compost.</p>
+            <div class="hero-buttons">
+                <a href="#shop-section" class="btn btn-primary">Shop Organic Sachets</a>
+                <a href="#story-section" class="btn btn-secondary">Our Harvest Story</a>
+            </div>
+            <div class="hero-features-strip">
+                <div class="h-feature">
+                    <span class="h-feat-icon">🍃</span>
+                    <span>Whole Leaf Quality</span>
+                </div>
+                <div class="h-feature">
+                    <span class="h-feat-icon">♻️</span>
+                    <span>100% Compostable</span>
+                </div>
+                <div class="h-feature">
+                    <span class="h-feat-icon">🏔️</span>
+                    <span>Basalt, Colorado</span>
+                </div>
+            </div>
+        </div>
+        <div class="section-divider">
+            <svg viewBox="0 0 1440 100" fill="none" preserveAspectRatio="none">
+                <path d="M0,80 C240,110 480,110 720,80 C960,50 1200,50 1440,80 L1440,100 L0,100 Z" fill="#F9F6F0"></path>
+            </svg>
+        </div>
+    </section>
+    <section class="category-section" id="category-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Curated Offerings</span>
+                <h2>Shop By Tea Category</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="category-grid">
+                <a href="#shop-section" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="./assets/green-tea.png" alt="Tea Sachets">
+                    </div>
+                    <div class="cat-content">
+                        <h3>Pyramid Sachets</h3>
+                        <p>Enjoy whole leaf luxury with bag convenience.</p>
+                        <span class="cat-link">Explore Sachets →</span>
+                    </div>
+                </a>
+                <a href="#shop-section" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="./assets/story-harvest.png" alt="Loose Leaf Tea">
+                    </div>
+                    <div class="cat-content">
+                        <h3>Loose Leaf Teas</h3>
+                        <p>Traditional loose leaf for ultimate brewing mastery.</p>
+                        <span class="cat-link">Explore Loose Leaf →</span>
+                    </div>
+                </a>
+                <a href="#shop-section" class="category-card">
+                    <div class="cat-img-box">
+                        <img src="./assets/chai-latte.png" alt="Latte Powders">
+                    </div>
+                    <div class="cat-content">
+                        <h3>Matcha &amp; Latte Mixes</h3>
+                        <p>Sweetened stone-ground matcha and creamy chai mixes.</p>
+                        <span class="cat-link">Explore Mixes →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="story-section" id="story-section">
+        <div class="container story-grid">
+            <div class="story-image-column">
+                <div class="floating-badge">⛰️ Colorado Born</div>
+                <img src="./assets/story-harvest.png" alt="Two Leaves and a Bud harvest pluck" class="story-main-img">
+                <div class="story-inset-box">
+                    <h4>The Perfect Pluck</h4>
+                    <p>Sourcing only the premium top <strong>two leaves and a single bud</strong> guarantees maximum flavor extraction and optimal sweetness.</p>
+                </div>
+            </div>
+            <div class="story-content-column">
+                <span class="subtitle">Our Organic Philosophy</span>
+                <h2>Why we are called "Two Leaves and a Bud"</h2>
+                <div class="header-line left-aligned"></div>
+                <p class="story-bold-p">We aren't just selling tea; we're on a quest to bring you the premium whole tea leaf experience. Sourced ethically, packaged responsibly.</p>
+                <div class="story-feature-list">
+                    <div class="story-feat-item">
+                        <div class="story-feat-bullet">1</div>
+                        <div class="story-feat-desc">
+                            <h5>True Whole Leaf Tea</h5>
+                            <p>Most regular tea bags contain ground-up tea dust. We source beautiful, intact whole leaves that unfold gracefully inside your cup.</p>
+                        </div>
+                    </div>
+                    <div class="story-feat-item">
+                        <div class="story-feat-bullet">2</div>
+                        <div class="story-feat-desc">
+                            <h5>Eco-Friendly Pyramid Sachets</h5>
+                            <p>Our spacious, pyramid-shaped sachets are made from plant-based cornstarch. They allow the tea leaves to expand fully and are 100% compostable.</p>
+                        </div>
+                    </div>
+                    <div class="story-feat-item">
+                        <div class="story-feat-bullet">3</div>
+                        <div class="story-feat-desc">
+                            <h5>Mountain Crafted Quality</h5>
+                            <p>Based in Basalt, Colorado, our crisp mountain altitude inspires us to keep our teas pure, organic, and entirely unpretentious.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#philosophy-section" class="btn btn-primary">Learn Tea 101</a>
+            </div>
+        </div>
+    </section>
+    <section class="products-section" id="shop-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Steeped Favorites</span>
+                <h2>Shop Best Sellers</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="product-filters-wrapper">
+                <input type="radio" name="product-filter" id="filter-all" class="filter-radio-input" checked>
+                <input type="radio" name="product-filter" id="filter-green" class="filter-radio-input">
+                <input type="radio" name="product-filter" id="filter-black" class="filter-radio-input">
+                <input type="radio" name="product-filter" id="filter-herbal" class="filter-radio-input">
+                <div class="filter-labels-container">
+                    <label for="filter-all" class="filter-btn">Shop All</label>
+                    <label for="filter-green" class="filter-btn">Green Teas</label>
+                    <label for="filter-black" class="filter-btn">Black Teas</label>
+                    <label for="filter-herbal" class="filter-btn">Herbal Infusions</label>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card type-green">
+                        <div class="p-card-header">
+                            <span class="p-badge">Certified Organic</span>
+                            <div class="p-rating">★★★★★ <span class="p-review-count">(118)</span></div>
+                        </div>
+                        <div class="p-image-box">
+                            <img src="./assets/green-tea.png" alt="Organic Jasmine Petal Tea">
+                            <div class="p-hover-overlay">
+                                <label for="quickview-jasmine" class="p-quickview-btn">Quick View</label>
+                            </div>
+                        </div>
+                        <div class="p-card-body">
+                            <span class="p-type">Green Tea &bull; Caffeine</span>
+                            <h3>Organic Jasmine Petal</h3>
+                            <p class="p-desc">Delicately scented with authentic jasmine blossoms for a refreshing, floral finish.</p>
+                            <div class="p-purchase-row">
+                                <span class="p-price">$12.95</span>
+                                <label for="cart-drawer-toggle" class="p-add-cart-btn">Add to Cart</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card type-herbal">
+                        <div class="p-card-header">
+                            <span class="p-badge">Oregon Grown</span>
+                            <div class="p-rating">★★★★★ <span class="p-review-count">(204)</span></div>
+                        </div>
+                        <div class="p-image-box">
+                            <img src="./assets/peppermint-tea.png" alt="Organic Peppermint Tea">
+                            <div class="p-hover-overlay">
+                                <label for="quickview-peppermint" class="p-quickview-btn">Quick View</label>
+                            </div>
+                        </div>
+                        <div class="p-card-body">
+                            <span class="p-type">Herbal Infusion &bull; Caffeine-Free</span>
+                            <h3>Organic Peppermint</h3>
+                            <p class="p-desc">Incredibly crisp, pure peppermint leaves grown in Oregon. Instantly cooling.</p>
+                            <div class="p-purchase-row">
+                                <span class="p-price">$12.95</span>
+                                <label for="cart-drawer-toggle" class="p-add-cart-btn">Add to Cart</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card type-black">
+                        <div class="p-card-header">
+                            <span class="p-badge">Bold Spiced</span>
+                            <div class="p-rating">★★★★★ <span class="p-review-count">(89)</span></div>
+                        </div>
+                        <div class="p-image-box">
+                            <img src="./assets/chai-latte.png" alt="Mountain High Chai">
+                            <div class="p-hover-overlay">
+                                <label for="quickview-chai" class="p-quickview-btn">Quick View</label>
+                            </div>
+                        </div>
+                        <div class="p-card-body">
+                            <span class="p-type">Black Tea &bull; High Caffeine</span>
+                            <h3>Mountain High Chai</h3>
+                            <p class="p-desc">Bold Assam black tea infused with ginger, cardamom, clove, and cinnamon.</p>
+                            <div class="p-purchase-row">
+                                <span class="p-price">$14.50</span>
+                                <label for="cart-drawer-toggle" class="p-add-cart-btn">Add to Cart</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card type-herbal">
+                        <div class="p-card-header">
+                            <span class="p-badge">Best Seller</span>
+                            <div class="p-rating">★★★★★ <span class="p-review-count">(312)</span></div>
+                        </div>
+                        <div class="p-image-box">
+                            <img src="./assets/story-harvest.png" alt="Alpine Berry Tea">
+                            <div class="p-hover-overlay">
+                                <label for="quickview-peppermint" class="p-quickview-btn">Quick View</label>
+                            </div>
+                        </div>
+                        <div class="p-card-body">
+                            <span class="p-type">Herbal Infusion &bull; Caffeine-Free</span>
+                            <h3>Organic Alpine Berry</h3>
+                            <p class="p-desc">Naturally sweet blend of bright hibiscus, sour apple, and deep mountain berries.</p>
+                            <div class="p-purchase-row">
+                                <span class="p-price">$12.95</span>
+                                <label for="cart-drawer-toggle" class="p-add-cart-btn">Add to Cart</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card type-green">
+                        <div class="p-card-header">
+                            <span class="p-badge">Single Estate</span>
+                            <div class="p-rating">★★★★★ <span class="p-review-count">(94)</span></div>
+                        </div>
+                        <div class="p-image-box">
+                            <img src="./assets/green-tea.png" alt="Tamayokucha Japanese Green Tea">
+                            <div class="p-hover-overlay">
+                                <label for="quickview-jasmine" class="p-quickview-btn">Quick View</label>
+                            </div>
+                        </div>
+                        <div class="p-card-body">
+                            <span class="p-type">Green Tea &bull; Mild Caffeine</span>
+                            <h3>Organic Tamayokucha</h3>
+                            <p class="p-desc">Steeped Japanese green tea with savory umami sweetness and glowing green liquor.</p>
+                            <div class="p-purchase-row">
+                                <span class="p-price">$13.50</span>
+                                <label for="cart-drawer-toggle" class="p-add-cart-btn">Add to Cart</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card type-black">
+                        <div class="p-card-header">
+                            <span class="p-badge">Malty Rich</span>
+                            <div class="p-rating">★★★★★ <span class="p-review-count">(72)</span></div>
+                        </div>
+                        <div class="p-image-box">
+                            <img src="./assets/chai-latte.png" alt="Organic Assam Black Tea">
+                            <div class="p-hover-overlay">
+                                <label for="quickview-chai" class="p-quickview-btn">Quick View</label>
+                            </div>
+                        </div>
+                        <div class="p-card-body">
+                            <span class="p-type">Black Tea &bull; High Caffeine</span>
+                            <h3>Organic Assam Estate</h3>
+                            <p class="p-desc">Malty, full-bodied black tea from India's valley. Perfect for breakfast with milk.</p>
+                            <div class="p-purchase-row">
+                                <span class="p-price">$12.95</span>
+                                <label for="cart-drawer-toggle" class="p-add-cart-btn">Add to Cart</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="modal-overlay modal-jasmine">
+        <label for="quickview-jasmine" class="modal-backdrop-close"></label>
+        <div class="modal-box">
+            <label for="quickview-jasmine" class="modal-close-btn">✕</label>
+            <div class="modal-grid">
+                <div class="modal-img-col">
+                    <img src="./assets/green-tea.png" alt="Organic Jasmine Petal">
+                </div>
+                <div class="modal-info-col">
+                    <span class="modal-badge">Organic Certified</span>
+                    <h2>Organic Jasmine Petal</h2>
+                    <div class="modal-rating">★★★★★ (118 Customer Reviews)</div>
+                    <div class="modal-price">$12.95</div>
+                    <p class="modal-description">This green tea is scented by layering organic jasmine blossoms repeatedly with premium green tea leaves. The dry jasmine flowers are manually sifted out, leaving an intensely floral scent, sweet light flavor, and clean crisp finish.</p>
+                    <div class="modal-specs">
+                        <div class="spec-row"><span>Caffeine:</span> <span>Moderate</span></div>
+                        <div class="spec-row"><span>Brew Time:</span> <span>2-3 Minutes at 180°F</span></div>
+                        <div class="spec-row"><span>Origin:</span> <span>Fujian Province, China</span></div>
+                        <div class="spec-row"><span>Sachets:</span> <span>15 plant-based PLA cornstarch sachets</span></div>
+                    </div>
+                    <div class="modal-action-row">
+                        <label for="cart-drawer-toggle" class="btn btn-primary modal-add-btn">Add to Cart</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal-overlay modal-peppermint">
+        <label for="quickview-peppermint" class="modal-backdrop-close"></label>
+        <div class="modal-box">
+            <label for="quickview-peppermint" class="modal-close-btn">✕</label>
+            <div class="modal-grid">
+                <div class="modal-img-col">
+                    <img src="./assets/peppermint-tea.png" alt="Organic Peppermint">
+                </div>
+                <div class="modal-info-col">
+                    <span class="modal-badge">Pacific Northwest</span>
+                    <h2>Organic Peppermint</h2>
+                    <div class="modal-rating">★★★★★ (204 Customer Reviews)</div>
+                    <div class="modal-price">$12.95</div>
+                    <p class="modal-description">Oregon yields the absolute crispest, highest-menthol peppermint in the world. Our loose peppermint leaves expand beautifully inside their sachets, releasing a clean, stimulating mint oil aroma that naturally settles stomachs and clarifies the mind.</p>
+                    <div class="modal-specs">
+                        <div class="spec-row"><span>Caffeine:</span> <span>Zero Caffeine</span></div>
+                        <div class="spec-row"><span>Brew Time:</span> <span>4-5 Minutes at 212°F</span></div>
+                        <div class="spec-row"><span>Origin:</span> <span>Willamette Valley, Oregon</span></div>
+                        <div class="spec-row"><span>Sachets:</span> <span>15 plant-based PLA cornstarch sachets</span></div>
+                    </div>
+                    <div class="modal-action-row">
+                        <label for="cart-drawer-toggle" class="btn btn-primary modal-add-btn">Add to Cart</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal-overlay modal-chai">
+        <label for="quickview-chai" class="modal-backdrop-close"></label>
+        <div class="modal-box">
+            <label for="quickview-chai" class="modal-close-btn">✕</label>
+            <div class="modal-grid">
+                <div class="modal-img-col">
+                    <img src="./assets/chai-latte.png" alt="Mountain High Chai">
+                </div>
+                <div class="modal-info-col">
+                    <span class="modal-badge">Exotic Spiced</span>
+                    <h2>Mountain High Chai</h2>
+                    <div class="modal-rating">★★★★★ (89 Customer Reviews)</div>
+                    <div class="modal-price">$14.50</div>
+                    <p class="modal-description">This malty black tea base from Assam is layered with spicy organic ginger root, cracked cardamom pods, warm sweet cloves, cinnamon pieces, and organic black pepper. Crafted specifically to withstand milk and sweetening for a true chai experience.</p>
+                    <div class="modal-specs">
+                        <div class="spec-row"><span>Caffeine:</span> <span>High Caffeine</span></div>
+                        <div class="spec-row"><span>Brew Time:</span> <span>4-5 Minutes at 212°F</span></div>
+                        <div class="spec-row"><span>Origin:</span> <span>Assam, India &bull; Custom Blended</span></div>
+                        <div class="spec-row"><span>Packaging:</span> <span>Hermetically sealed spice tin</span></div>
+                    </div>
+                    <div class="modal-action-row">
+                        <label for="cart-drawer-toggle" class="btn btn-primary modal-add-btn">Add to Cart</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="philosophy-section" id="philosophy-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">The Art of Steeping</span>
+                <h2>Tea 101: Simple Brewing Guide</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="brewing-guide-grid">
+                <div class="brew-card">
+                    <div class="brew-icon-box">
+                        <span class="brew-icon">🍵</span>
+                    </div>
+                    <h4>1. Green Tea</h4>
+                    <p class="brew-temp">170°F &bull; 2-3 mins</p>
+                    <p>Too hot or too long makes green tea bitter. Keep water cooling for 2 minutes after boil before steeping.</p>
+                </div>
+                <div class="brew-card">
+                    <div class="brew-icon-box">
+                        <span class="brew-icon">☕</span>
+                    </div>
+                    <h4>2. Black Tea</h4>
+                    <p class="brew-temp">212°F &bull; 4-5 mins</p>
+                    <p>Pour boiling water directly over black tea sachets to release the rich malt and bold tannins fully.</p>
+                </div>
+                <div class="brew-card">
+                    <div class="brew-icon-box">
+                        <span class="brew-icon">🌸</span>
+                    </div>
+                    <h4>3. Herbal Infusion</h4>
+                    <p class="brew-temp">212°F &bull; 5-7 mins</p>
+                    <p>Herbal and botanical blends cannot over-steep. Leave the sachet in as long as you wish for rich flavor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="reviews-section" id="reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Real Steeped Feedback</span>
+                <h2>What Tea Drinkers Say</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="reviews-slider-wrapper">
+                <input type="radio" name="review-slide" id="rev-1" class="rev-radio-input" checked>
+                <input type="radio" name="review-slide" id="rev-2" class="rev-radio-input">
+                <input type="radio" name="review-slide" id="rev-3" class="rev-radio-input">
+                <div class="reviews-slides-container">
+                    <div class="review-slide-card slide-first">
+                        <div class="rev-quote">“</div>
+                        <p class="rev-text">"I will never drink standard tea bags again. You can literally watch the beautiful jasmine whole leaves open up inside the pyramid bags. The flavor is incredibly soft, and there is absolutely zero bitterness. Absolute tea luxury."</p>
+                        <div class="rev-stars">★★★★★</div>
+                        <h4 class="rev-author">Sarah M.</h4>
+                        <span class="rev-verified">✓ Verified Tea Enthusiast</span>
+                    </div>
+                    <div class="review-slide-card slide-second">
+                        <div class="rev-quote">“</div>
+                        <p class="rev-text">"The Oregon organic Peppermint is stunning! The minute the hot water touches the sachet, the entire room smells like fresh mint oil. It has saved my stomach and replaced coffee for my night routine."</p>
+                        <div class="rev-stars">★★★★★</div>
+                        <h4 class="rev-author">David K.</h4>
+                        <span class="rev-verified">✓ Verified Tea Enthusiast</span>
+                    </div>
+                    <div class="review-slide-card slide-third">
+                        <div class="rev-quote">“</div>
+                        <p class="rev-text">"Unbelievable high-altitude quality. The Mountain High Chai has just the right amount of black pepper kick. I boil it in a pot with soy milk and raw maple syrup and it easily beats my coffee shop latte!"</p>
+                        <div class="rev-stars">★★★★★</div>
+                        <h4 class="rev-author">Elena R.</h4>
+                        <span class="rev-verified">✓ Verified Tea Enthusiast</span>
+                    </div>
+                </div>
+                <div class="reviews-slider-dots">
+                    <label for="rev-1" class="slider-dot"></label>
+                    <label for="rev-2" class="slider-dot"></label>
+                    <label for="rev-3" class="slider-dot"></label>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="journal-section" id="journal-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">Earthy Wisdom</span>
+                <h2>The Tea Journal</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="journal-grid">
+                <article class="journal-card">
+                    <div class="journal-img-box">
+                        <img src="./assets/hero-bg.png" alt="Compostable packaging article">
+                    </div>
+                    <div class="journal-body">
+                        <span class="journal-date">Sustainability &bull; May 14, 2026</span>
+                        <h3>Our Journey to 100% Plant-Based Packaging</h3>
+                        <p>Learn how we engineered fully compostable pyramid sachets from cornstarch instead of using microplastic nylon bags.</p>
+                        <a href="#journal-article-1" class="journal-read-link">Read Article →</a>
+                    </div>
+                </article>
+                <article class="journal-card">
+                    <div class="journal-img-box">
+                        <img src="./assets/green-tea.png" alt="Matcha whisking article">
+                    </div>
+                    <div class="journal-body">
+                        <span class="journal-date">Recipes &bull; April 29, 2026</span>
+                        <h3>The Secret to a Perfect London Fog Latte</h3>
+                        <p>A step-by-step masterclass on brewing Earl Grey with steamed vanilla oat milk and sugar for the perfect cloudy fog latte.</p>
+                        <a href="#journal-article-2" class="journal-read-link">Read Article →</a>
+                    </div>
+                </article>
+                <article class="journal-card">
+                    <div class="journal-img-box">
+                        <img src="./assets/story-harvest.png" alt="Tea farming article">
+                    </div>
+                    <div class="journal-body">
+                        <span class="journal-date">Tea Science &bull; March 18, 2026</span>
+                        <h3>What is the 'Perfect Pluck' in Agriculture?</h3>
+                        <p>Diving into the traditional, labor-intensive method of picking only the top two leaves and one bud from Camellia sinensis.</p>
+                        <a href="#journal-article-3" class="journal-read-link">Read Article →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <footer class="main-footer">
+        <div class="footer-newsletter" id="footer-newsletter">
+            <div class="newsletter-container">
+                <div class="newsletter-text">
+                    <h3>Keep Your Cup Full</h3>
+                    <p>Subscribe for brewing masterclasses, new single-estate organic harvests, and 15% off your first steep.</p>
+                </div>
+                <div class="newsletter-form-box">
+                    <form action="#newsletter-subscribed" class="newsletter-form">
+                        <input type="email" placeholder="Your favorite email address..." class="newsletter-input" required>
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </form>
+                    <p class="newsletter-success-msg">🎉 Success! Check your inbox for your 15% discount code.</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-main-links">
+            <div class="container footer-grid">
+                <div class="footer-col footer-brand-info">
+                    <h4>Two Leaves &amp; a Bud</h4>
+                    <p class="footer-about-text">We are an independent organic tea company based in Basalt, Colorado. We believe whole leaf tea in compostable sachets is the most perfect way to brew.</p>
+                    <div class="certifications-row">
+                        <span class="cert-badge" title="USDA Certified Organic">USDA Organic</span>
+                        <span class="cert-badge" title="Non-GMO Verified">Non-GMO</span>
+                        <span class="cert-badge" title="100% Compostable PLA">Compostable</span>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h5>Shop Teas</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="#shop-section">Pyramid Sachets</a></li>
+                        <li><a href="#shop-section">Loose Leaf Tea canisters</a></li>
+                        <li><a href="#shop-section">Bulk Naked Sachets</a></li>
+                        <li><a href="#shop-section">Matcha &amp; Latte Mixes</a></li>
+                        <li><a href="#shop-section">Specialty Teaware</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Tea Wisdom</h5>
+                    <ul class="footer-links-list">
+                        <li><a href="#story-section">Our Harvest Philosophy</a></li>
+                        <li><a href="#philosophy-section">Tea 101 Brewing Guide</a></li>
+                        <li><a href="#reviews-section">Customer Testimonials</a></li>
+                        <li><a href="#journal-section">Our Tea Journal</a></li>
+                        <li><a href="#shop-section">Wholesale Partnership</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Contact &amp; Care</h5>
+                    <p class="footer-contact">🏔️ Basalt, Colorado, USA</p>
+                    <p class="footer-contact">✉️ info@twoleavestea.com</p>
+                    <p class="footer-contact">📞 1-800-STEPT-UP</p>
+                    <div class="footer-socials">
+                        <a href="#fb" aria-label="Facebook">FB</a>
+                        <a href="#ig" aria-label="Instagram">IG</a>
+                        <a href="#tw" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom-bar">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Two Leaves and a Bud Tea Company. All Rights Reserved. Built for organic elegance.</p>
+                <div class="footer-legal-links">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms of Service</a>
+                    <a href="#sitemap">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
